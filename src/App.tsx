@@ -16,6 +16,7 @@ function App() {
   return (
     <div className="w-full min-h-screen bg-white text-gray-900 flex flex-col items-center justify-center p-6 box-border">
       <div className="w-full max-w-[816px] flex flex-col gap-4">
+        <h1 className="text-2xl font-bold font-roboto">Chọn loại model AI (LLM)</h1>
         <Select
           label="Chọn loại model AI (LLM)"
           options={modelOptions}
